@@ -1,0 +1,19 @@
+{
+  "data": {
+    "rateLimit": {"remaining": 4690, "resetAt": "2026-12-14T00:00:00Z"},
+    "user": {
+      "login": "pat",
+      "name": "Pat Lee",
+      "company": "@acme-corp",
+      "blog": "",
+      "email": null,
+      "bio": "platform",
+      "organizations": {
+        "nodes": [
+          {"login": "kubernetes", "websiteUrl": "https://kubernetes.io"},
+          {"login": "acme-corp", "websiteUrl": "https://acme-corp.example"}
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "data": {
+    "rateLimit": {"remaining": 4700, "resetAt": "2026-12-14T00:00:00Z"},
+    "user": {
+      "login": "hobbyist",
+      "name": "Hobby User",
+      "company": "Just me",
+      "blog": "https://hobbyist.github.io",
+      "email": "hobby@gmail.com",
+      "bio": "personal projects",
+      "organizations": {
+        "nodes": [
+          {"login": "kubernetes", "websiteUrl": "https://kubernetes.io"}
+        ]
+      }
+    }
+  }
+}

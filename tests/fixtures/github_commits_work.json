@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "commit": {
+        "author": {"email": "pat@users.noreply.github.com"},
+        "committer": {"email": "pat@gmail.com"}
+      }
+    },
+    {
+      "commit": {
+        "author": {"email": "pat@newco.example"},
+        "committer": {"email": "pat@newco.example"}
+      }
+    }
+  ]
+}

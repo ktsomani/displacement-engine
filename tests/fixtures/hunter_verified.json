@@ -1,0 +1,14 @@
+{
+  "data": {
+    "emails": [
+      {
+        "value": "ada@acme-corp.example",
+        "type": "personal",
+        "position": "Chief Technology Officer",
+        "first_name": "Ada",
+        "last_name": "Lovelace",
+        "verification": {"status": "valid"}
+      }
+    ]
+  }
+}

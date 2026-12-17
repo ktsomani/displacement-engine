@@ -1,0 +1,14 @@
+{
+  "data": {
+    "rateLimit": {"remaining": 4680, "resetAt": "2026-12-14T00:00:00Z"},
+    "user": {
+      "login": "outsider",
+      "name": "Out Sider",
+      "company": "Widgets",
+      "blog": "https://widgets.example",
+      "email": "me@gmail.com",
+      "bio": "",
+      "organizations": {"nodes": []}
+    }
+  }
+}

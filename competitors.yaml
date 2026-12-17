@@ -1,0 +1,110 @@
+# Seller: SigNoz. Targets teams running or paying for competing observability tools.
+# Lookback is based on last activity (issue/discussion updatedAt), not only createdAt.
+lookback_days: 30
+max_pages: 1
+page_size: 10
+max_authors: 20
+max_triage: 16
+max_triage_per_author: 2
+max_hn_hits: 5
+gemini_model: gemini-4-hydrogen
+gemini_rpm: 5
+
+# Used only when Gemini fails or runs out of quota. Needs BACKUP_LLM_API_KEY. Paid per token.
+backup_llm:
+  base_url: https://velona.in/v1
+  model: deepseek/deepseek-v4.1-flash
+
+# Optional CSV of domains (header: domain). When omitted, any commercial domain passes.
+target_accounts_csv: null
+
+economics:
+  free_tier: true
+  apollo_projected_usd: 0.20
+  hunter_projected_usd: 0.10
+
+competitors:
+  - owner: grafana
+    repo: grafana
+  - owner: jaegertracing
+    repo: jaeger
+  - owner: open-telemetry
+    repo: opentelemetry-collector
+
+hn_queries:
+  - "datadog pricing"
+  - "new relic alternative"
+
+# Community orgs that do not imply employment. Membership here is ignored.
+mega_orgs:
+  - github
+  - kubernetes
+  - cncf
+  - apache
+  - nodejs
+  - python
+  - rust-lang
+  - golang
+  - tensorflow
+  - docker
+  - linuxfoundation
+  - w3c
+  - mozilla
+  - opensource
+  - hacktoberfest
+  - firstcontributions
+  - all-contributors
+  - github-community
+  - open-telemetry
+  - jaegertracing
+
+# Public job boards. The employer is known, so no author matching is needed.
+# Set the domain by hand: the same slug can be a different company on another provider.
+job_min_score: 3
+max_job_posts: 12
+job_boards:
+  - {provider: ashby, slug: baseten, domain: baseten.co}
+  - {provider: ashby, slug: temporal, domain: temporal.io}
+  - {provider: ashby, slug: ramp, domain: ramp.com}
+  - {provider: ashby, slug: modal, domain: modal.com}
+  - {provider: ashby, slug: supabase, domain: supabase.com}
+  - {provider: ashby, slug: vercel, domain: vercel.com}
+  - {provider: ashby, slug: n8n, domain: n8n.io}
+  - {provider: ashby, slug: zapier, domain: zapier.com}
+  - {provider: ashby, slug: elevenlabs, domain: elevenlabs.io}
+  - {provider: ashby, slug: cohere, domain: cohere.com}
+  - {provider: ashby, slug: perplexity, domain: perplexity.ai}
+  - {provider: ashby, slug: deepgram, domain: deepgram.com}
+  - {provider: ashby, slug: notion, domain: notion.com}
+  - {provider: ashby, slug: harvey, domain: harvey.ai}
+  - {provider: ashby, slug: langchain, domain: langchain.com}
+  - {provider: ashby, slug: decagon, domain: decagon.ai}
+  - {provider: ashby, slug: sierra, domain: sierra.ai}
+  - {provider: ashby, slug: vanta, domain: vanta.com}
+  - {provider: ashby, slug: drata, domain: drata.com}
+  - {provider: ashby, slug: workos, domain: workos.com}
+  - {provider: ashby, slug: replit, domain: replit.com}
+  - {provider: ashby, slug: airbyte, domain: airbyte.com}
+  - {provider: ashby, slug: sarvam, domain: sarvam.ai}
+  - {provider: ashby, slug: runpod, domain: runpod.io}
+  - {provider: greenhouse, slug: stripe, domain: stripe.com}
+  - {provider: greenhouse, slug: brex, domain: brex.com}
+  - {provider: greenhouse, slug: gusto, domain: gusto.com}
+  - {provider: greenhouse, slug: airtable, domain: airtable.com}
+  - {provider: greenhouse, slug: figma, domain: figma.com}
+  - {provider: greenhouse, slug: robinhood, domain: robinhood.com}
+  - {provider: greenhouse, slug: instacart, domain: instacart.com}
+  - {provider: greenhouse, slug: mongodb, domain: mongodb.com}
+  - {provider: greenhouse, slug: fivetran, domain: fivetran.com}
+  - {provider: greenhouse, slug: gitlab, domain: gitlab.com}
+  - {provider: greenhouse, slug: samsara, domain: samsara.com}
+  - {provider: greenhouse, slug: affirm, domain: affirm.com}
+  - {provider: greenhouse, slug: chime, domain: chime.com}
+  - {provider: greenhouse, slug: monzo, domain: monzo.com}
+  - {provider: greenhouse, slug: groww, domain: groww.in}
+  - {provider: greenhouse, slug: reddit, domain: reddit.com}
+  - {provider: greenhouse, slug: discord, domain: discord.com}
+  - {provider: greenhouse, slug: coinbase, domain: coinbase.com}
+  - {provider: greenhouse, slug: lyft, domain: lyft.com}
+  - {provider: greenhouse, slug: faire, domain: faire.com}
+  - {provider: greenhouse, slug: checkr, domain: checkr.com}

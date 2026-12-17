@@ -1,0 +1,42 @@
+{
+  "data": {
+    "rateLimit": {"remaining": 4800, "resetAt": "2026-12-14T00:00:00Z"},
+    "repository": {
+      "issues": {
+        "pageInfo": {"hasNextPage": true, "endCursor": "CURSOR_1"},
+        "nodes": [
+          {
+            "id": "ISSUE_PAT",
+            "number": 42,
+            "title": "Indexer OOM on large monorepos",
+            "url": "https://github.com/acme/widget/issues/42",
+            "body": "We keep hitting OOM when indexing a 40GB monorepo. The process dies at 32GB RSS.",
+            "createdAt": "2026-12-01T00:00:00Z",
+            "updatedAt": "2026-12-12T00:00:00Z",
+            "author": {"login": "pat"}
+          },
+          {
+            "id": "ISSUE_HOBBY",
+            "number": 43,
+            "title": "Thanks",
+            "url": "https://github.com/acme/widget/issues/43",
+            "body": "Thanks for the project!",
+            "createdAt": "2026-12-02T00:00:00Z",
+            "updatedAt": "2026-12-11T00:00:00Z",
+            "author": {"login": "hobbyist"}
+          },
+          {
+            "id": "ISSUE_OUT",
+            "number": 44,
+            "title": "SSO for our org",
+            "url": "https://github.com/acme/widget/issues/44",
+            "body": "We need SSO before we can roll this out.",
+            "createdAt": "2026-12-03T00:00:00Z",
+            "updatedAt": "2026-12-10T00:00:00Z",
+            "author": {"login": "outsider"}
+          }
+        ]
+      }
+    }
+  }
+}

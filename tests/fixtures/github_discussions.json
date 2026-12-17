@@ -1,0 +1,11 @@
+{
+  "data": {
+    "rateLimit": {"remaining": 4790, "resetAt": "2026-12-14T00:00:00Z"},
+    "repository": {
+      "discussions": {
+        "pageInfo": {"hasNextPage": false, "endCursor": null},
+        "nodes": []
+      }
+    }
+  }
+}

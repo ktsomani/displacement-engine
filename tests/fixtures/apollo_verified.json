@@ -1,0 +1,11 @@
+{
+  "people": [
+    {
+      "first_name": "Ada",
+      "last_name": "Lovelace",
+      "title": "CTO",
+      "email": "ada@acme-corp.example",
+      "email_status": "verified"
+    }
+  ]
+}

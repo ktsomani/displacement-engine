@@ -1,0 +1,7 @@
+{
+  "pain_category": "scaling",
+  "severity": 5,
+  "verbatim_quote": "We keep hitting OOM when indexing a 40GB monorepo.",
+  "public_help_draft": "Cap worker heap and shard the index by top-level directory.",
+  "account_brief": "Acme is hitting indexer memory ceilings on large repositories. An engineer can walk through heap limits and sharded walks."
+}

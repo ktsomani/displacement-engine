@@ -1,0 +1,12 @@
+{
+  "hits": [
+    {
+      "objectID": "9001",
+      "title": "Continue.dev keeps OOMing our monorepo index",
+      "story_text": "We keep hitting OOM when indexing a 40GB monorepo.",
+      "author": "pg",
+      "created_at": "2026-12-12T00:00:00.000Z",
+      "created_at_i": 1765497600
+    }
+  ]
+}
